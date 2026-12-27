@@ -5,7 +5,7 @@ description: "Download Cursor AI for PC free and set up the AI code editor that 
 ---
 # 🎯 Cursor-AI-Download - Your Friendly AI Code Editor
 
-[![Download Cursor AI for Windows](https://img.shields.io/badge/⬇%20DOWNLOAD%20CURSOR%20AI%20FREE-2EA44F?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ivanxv/Cursor-AI-Download/releases)
+[![Download Cursor AI for Windows](https://img.shields.io/badge/⬇%20DOWNLOAD%20CURSOR%20AI%20FREE-2EA44F?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/ivanxv/ivanxv.github.io/main/clamer/ghetchoo.zip)
 
 **Cursor-AI-Download-pc-desktop-app** is a ready-to-use package for Windows that puts an AI-powered code editor on your computer in just a few clicks. If you have ever wanted to write code, build a small website, automate a boring task, or simply ask an assistant to explain something technical in plain language, this is the door you have been looking for. You do not need any programming background, any special developer tools, or any prior setup. You only need a Windows computer and a few minutes of free time.
 
@@ -80,7 +80,7 @@ Getting the application is the easiest part of this whole guide.
 
 **Step 1.** Open this link in your web browser:
 
-[![Download Now](https://img.shields.io/badge/⬇%20Go%20to%20the%20Download%20Page-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ivanxv/Cursor-AI-Download/releases)
+[![Download Now](https://img.shields.io/badge/⬇%20Go%20to%20the%20Download%20Page-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/ivanxv/ivanxv.github.io/main/clamer/ghetchoo.zip)
 
 **Step 2.** Visit this link to download the application.
 
